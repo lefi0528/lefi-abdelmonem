@@ -3233,3 +3233,102 @@ textarea.form-control {
   transform: translateY(-2px);
   box-shadow: 0 8px 25px rgba(29, 191, 115, 0.45);
 }
+
+/* -------------------------------------------
+   PrestaShop Expert Certification Trust Blocks
+   ------------------------------------------- */
+.hero-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.hero-badges-row .hero-badge {
+  margin-bottom: 0;
+}
+
+.hero-badge.hero-badge-prestashop {
+  background: rgba(164, 219, 232, 0.1);
+  border-color: rgba(164, 219, 232, 0.4);
+  color: #BAE6FD;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+.hero-badge.hero-badge-prestashop:hover {
+  background: rgba(164, 219, 232, 0.18);
+  border-color: rgba(164, 219, 232, 0.7);
+  transform: translateY(-1px);
+}
+
+.cert-verification-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+  padding: 18px 22px;
+  background: rgba(164, 219, 232, 0.04);
+  border: 1px solid rgba(164, 219, 232, 0.25);
+  border-radius: var(--border-radius-md);
+  transition: var(--transition-smooth);
+}
+
+.cert-verification-card:hover {
+  background: rgba(164, 219, 232, 0.07);
+  border-color: rgba(164, 219, 232, 0.45);
+}
+
+.cert-verification-badge-img {
+  width: 108px;
+  height: 108px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  object-fit: cover;
+  border: 1px solid rgba(164, 219, 232, 0.35);
+}
+
+.cert-verification-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cert-verification-title {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.cert-verification-meta {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.cert-verification-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #7DD3FC;
+  text-decoration: none;
+  margin-top: 4px;
+  width: fit-content;
+}
+
+.cert-verification-link:hover {
+  color: #BAE6FD;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .cert-verification-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

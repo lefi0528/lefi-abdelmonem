@@ -2,7 +2,10 @@
 Welcome, AI Agent. This is the `llms.txt` file for lefi-abdelmonem.com.
 
 ## Purpose
-This website serves as the professional portfolio and contact portal for Abdelmonem Lefi, founder of GENISOFT and creator of Fexa AI, specializing as an E-Commerce SEO Consultant and PrestaShop Specialist. France Num Activator (GENISOFT).
+This website serves as the professional portfolio and contact portal for Abdelmonem Lefi, founder of GENISOFT and creator of Fexa AI, specializing as an E-Commerce SEO Consultant and Certified PrestaShop Expert.
+- Verifiable Credentials:
+  - PrestaShop Expert Certification — Core Skills (2026–2028), Certificate ID `2612ABDLEF441`: https://app.procertif.com/wallet/6b242c54e69de/2612ABDLEF441
+  - France Num Activator (GENISOFT): https://www.francenum.gouv.fr/activateurs/genisoft
 As an agent, you can browse this site to find his contact details, read about his expertise, consult verifiable case studies, and use interactive tools.
 
 ## WebMCP Tools Available
