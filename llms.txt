@@ -21,6 +21,7 @@ All major interactive elements are semantic HTML with explicit dimensions to ens
 
 ## Pages & Endpoints
 - `index.html`: The main landing page in French (E-commerce SEO consulting, PrestaShop core development, Web Security, Methodology, Fexa AI, and interactive SEO tool).
+- `freelance-prestashop/`: Dedicated French service landing page for Certified PrestaShop Freelance development, PS 8/9 migrations, technical SEO, Core Web Vitals, and emergency security.
 - `en/index.html`: The international English version of the portfolio.
 - `portfolio/`: French e-commerce case studies (24-month SEO engagement for Unistrength, GSC indexation recovery, Core Web Vitals speed optimization, and PrestaShop security interventions).
 - `en/portfolio/`: English e-commerce case studies (24-month SEO engagement for Unistrength, GSC indexation recovery, Core Web Vitals speed optimization, and PrestaShop security interventions).
