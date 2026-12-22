@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PrestaShop 9.2.2 : les correctifs SEO à contrôler sur votre boutique | Lefi Abdelmonem</title>
+  <meta name="description" content="PrestaShop 9.2.2 corrige des erreurs 500, une redirection www et des données structurées perdues. Quelles boutiques sont touchées et quoi vérifier.">
+  <meta name="author" content="Lefi Abdelmonem">
+  <link rel="canonical" href="https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/">
+  <meta name="robots" content="index, follow">
+
+  <!-- OpenGraph Tags -->
+  <meta property="og:title" content="PrestaShop 9.2.2 : les correctifs SEO à contrôler sur votre boutique | Lefi Abdelmonem">
+  <meta property="og:description" content="PrestaShop 9.2.2 corrige des erreurs 500, une redirection www et des données structurées perdues. Quelles boutiques sont touchées et quoi vérifier.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/">
+  <meta property="og:site_name" content="Lefi Abdelmonem">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:image" content="https://lefi-abdelmonem.com/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <!-- Twitter Card Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="PrestaShop 9.2.2 : les correctifs SEO à contrôler sur votre boutique">
+  <meta name="twitter:description" content="PrestaShop 9.2.2 corrige des erreurs 500, une redirection www et des données structurées perdues. Quelles boutiques sont touchées et quoi vérifier.">
+  <meta name="twitter:image" content="https://lefi-abdelmonem.com/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../style.css?v=6">
+
+  <!-- WebMCP Agentic Web Standard -->
+  <link rel="webmcp" type="application/json" href="../webmcp.json">
+
+  <!-- JSON-LD Structured Data (TechArticle & Breadcrumbs) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/#article",
+      "isPartOf": {
+        "@id": "https://lefi-abdelmonem.com/#website"
+      },
+      "headline": "PrestaShop 9.2.2 : les correctifs SEO à contrôler sur votre boutique",
+      "description": "PrestaShop 9.2.2 corrige des erreurs 500, une redirection www et des données structurées perdues. Quelles boutiques sont touchées et quoi vérifier.",
+      "url": "https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "inLanguage": "fr",
+      "author": {
+        "@type": "Person",
+        "@id": "https://lefi-abdelmonem.com/#person",
+        "name": "Lefi Abdelmonem",
+        "url": "https://lefi-abdelmonem.com/"
+      },
+      "publisher": {
+        "@type": "Person",
+        "name": "Lefi Abdelmonem",
+        "url": "https://lefi-abdelmonem.com/"
+      },
+      "image": "https://lefi-abdelmonem.com/og-image.jpg",
+      "mainEntityOfPage": "https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://lefi-abdelmonem.com/prestashop-9-2-2-seo-fixes-url-structured-data/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Accueil",
+          "item": "https://lefi-abdelmonem.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Actualités & Veille",
+          "item": "https://lefi-abdelmonem.com/#news"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Versions PrestaShop"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    .article-page-wrapper {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .article-container {
+      flex-grow: 1;
+      width: 100%;
+      max-width: 880px;
+      margin: 120px auto 80px auto;
+      padding: 0 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .article-view-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: var(--border-radius-lg);
+      padding: 52px 48px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+    .article-nav-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      flex-wrap: wrap;
+    }
+    .article-badge-brand {
+      background: rgba(0, 240, 255, 0.12);
+      color: var(--accent-seo);
+      border: 1px solid rgba(0, 240, 255, 0.3);
+      padding: 4px 12px;
+      border-radius: 9999px;
+      font-weight: 600;
+      font-size: 0.8rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .article-title-main {
+      font-family: var(--font-title);
+      font-size: 2.35rem;
+      font-weight: 700;
+      line-height: 1.28;
+      color: var(--text-primary);
+      margin-bottom: 18px;
+      letter-spacing: -0.02em;
+    }
+    .article-subtitle {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: var(--text-secondary);
+      margin-bottom: 28px;
+      font-weight: 400;
+    }
+    .article-content-body {
+      color: var(--text-secondary);
+      font-size: 1.08rem;
+      line-height: 1.85;
+      font-family: var(--font-body);
+    }
+    .article-content-body p { margin-bottom: 24px; }
+    .article-content-body h2 {
+      font-family: var(--font-title);
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 44px 0 22px 0;
+      border-left: 4px solid var(--accent-seo);
+      padding-left: 16px;
+      line-height: 1.3;
+    }
+    .article-content-body h3 {
+      font-family: var(--font-title);
+      font-size: 1.28rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin: 30px 0 16px 0;
+    }
+    .article-content-body ul, .article-content-body ol {
+      margin: 20px 0 28px 24px;
+    }
+    .article-content-body li {
+      margin-bottom: 12px;
+      line-height: 1.7;
+    }
+    .article-content-body a {
+      color: var(--accent-seo);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .article-content-body code {
+      font-family: 'Fira Code', 'Courier New', monospace;
+      font-size: 0.92em;
+      background: rgba(255, 255, 255, 0.06);
+      padding: 1px 6px;
+      border-radius: 5px;
+      overflow-wrap: anywhere;
+    }
+    .article-content-body pre {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin: 14px 0;
+      overflow-x: auto;
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+    .article-content-body pre code { background: none; padding: 0; overflow-wrap: normal; }
+    .article-remark-block {
+      background: rgba(0, 240, 255, 0.05);
+      border-left: 3px solid var(--accent-seo);
+      padding: 22px 26px;
+      border-radius: 0 12px 12px 0;
+      margin: 36px 0;
+      color: var(--text-primary);
+      font-size: 1.05rem;
+      line-height: 1.75;
+    }
+    .article-callout-warning {
+      background: rgba(255, 170, 0, 0.08);
+      border-left: 3px solid #ffaa00;
+      padding: 20px 24px;
+      border-radius: 0 12px 12px 0;
+      margin: 32px 0;
+      color: #ffda79;
+      line-height: 1.7;
+    }
+    .article-table-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      margin: 32px 0;
+    }
+    .article-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.95rem;
+    }
+    .article-table th, .article-table td {
+      padding: 14px 16px;
+      border: 1px solid var(--border-color);
+      text-align: left;
+      vertical-align: top;
+    }
+    .article-table th {
+      background: rgba(255, 255, 255, 0.05);
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    .article-table td {
+      color: var(--text-secondary);
+    }
+    .article-method-note {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border-color);
+      padding-top: 20px;
+      margin-top: 40px;
+    }
+    .article-sources li {
+      font-size: 0.95rem;
+      overflow-wrap: anywhere;
+    }
+    .article-cta-box {
+      margin-top: 52px;
+      padding: 36px;
+      background: linear-gradient(135deg, rgba(0, 240, 255, 0.12), rgba(173, 0, 255, 0.08));
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      text-align: center;
+    }
+    .article-cta-box h3 {
+      font-size: 1.45rem;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+    .article-cta-box p {
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+      max-width: 620px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .article-back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+      font-family: var(--font-title);
+      font-weight: 500;
+      margin-bottom: 32px;
+      transition: var(--transition-smooth);
+      width: fit-content;
+    }
+    .article-back-link:hover {
+      color: var(--text-primary);
+      transform: translateX(-4px);
+    }
+    @media (max-width: 768px) {
+      .article-container { margin-top: 100px; margin-bottom: 40px; }
+      .article-view-card { padding: 30px 20px; }
+      .article-title-main { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="article-page-wrapper">
+
+    <!-- Navbar (Static Header) -->
+    <header class="main-header" style="position: fixed; top: 0; width: 100%; z-index: 100;">
+      <div class="container header-container" style="display: flex; justify-content: space-between; align-items: center; padding: 16px 24px;">
+        <a href="../" class="logo">
+          LEFI <span class="logo-accent">.ABDELMONEM</span>
+        </a>
+        <nav class="nav-menu" style="display: flex; gap: 20px; align-items: center;">
+          <a href="../#home" class="nav-link">Accueil</a>
+          <a href="../#services" class="nav-link">Expertises</a>
+          <a href="../#news" class="nav-link active">Actualités</a>
+          <a href="../#contact" class="nav-link nav-btn btn-primary" style="padding: 8px 20px; border-radius: 9999px;">Me Contacter</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Ambient Glowing Orb -->
+    <div class="ambient-glows">
+      <div class="glow-orb" style="width: 520px; height: 520px; top: 12%; left: 50%; transform: translateX(-50%); filter: blur(140px); opacity: 0.12; background: radial-gradient(circle, var(--accent-seo) 0%, rgba(173, 0, 255, 0) 70%);"></div>
+    </div>
+
+    <!-- Article Content Container -->
+    <main class="article-container">
+
+      <a href="../#news" class="article-back-link">
+        &larr; Retour à l'accueil / Actualités
+      </a>
+
+      <article class="article-view-card">
+
+        <header>
+          <div class="article-nav-header">
+            <span class="article-badge-brand">Version PrestaShop</span>
+            <span>📅 22 Décembre 2026</span>
+            <span>⏱️ 8 min de lecture</span>
+            <span>✍️ Par Lefi Abdelmonem</span>
+          </div>
+
+          <h1 class="article-title-main">
+            PrestaShop 9.2.2 : les correctifs SEO à contrôler sur votre boutique
+          </h1>
+
+          <div class="article-subtitle">
+            La faille critique occupe la note de version. Le journal des modifications contient aussi des correctifs qui touchent l'exploration, les redirections et le balisage des fiches produits.
+          </div>
+        </header>
+
+        <div class="article-content-body">
+
+          <p>PrestaShop 9.2.2 est disponible depuis le 17 décembre 2026. Outre un correctif de sécurité critique, elle répare trois causes d'erreur 500 sur des pages publiques, une redirection www qui doublait les paramètres d'URL et un défaut qui pouvait effacer le balisage <code>Product</code> d'une fiche. Votre exposition dépend de votre version, de vos langues et de votre configuration.</p>
+          <h2>1. Ce qui a été annoncé</h2>
+          <p>PrestaShop présente la 9.2.2 comme la première version de maintenance régulière de la branche 9.2, avec près de deux cents pull requests fusionnées et sans rupture de compatibilité (<a href="https://build.prestashop-project.org/news/2026/prestashop-9-2-2-maintenance-release/">note de version du 17 décembre 2026</a>). L'éditeur recommande de mettre à jour dès que possible, à cause d'une faille notée 9,8 sur 10 qui concerne les boutiques PrestaShop 9 dont le mode debug est activé (<a href="https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-cw6r-fp2q-93mx">avis GHSA-cw6r-fp2q-93mx</a>).</p>
+          <p>La note ne regroupe pas les correctifs utiles au référencement : ils sont dispersés dans le journal complet, entre le back-office, le front-office et le cœur. Voici ceux dont nous avons lu le code.</p>
+          <div class="article-table-wrapper"><table class="article-table"><thead><tr><th>Ce qui change</th><th>Boutiques concernées</th><th>À vérifier</th></tr></thead><tbody><tr><td>Une valeur de caractéristique contenant certaines lettres ne casse plus les données structurées (<a href="https://github.com/PrestaShop/PrestaShop/pull/43047">#43047</a>)</td><td>9.2.0 et 9.2.1, surtout en polonais, en grec ou en russe ; plus rarement dans une langue nordique</td><td>Code source d'une fiche concernée</td></tr><tr><td>Un produit rattaché à une marque supprimée ne renvoie plus d'erreur 500 (<a href="https://github.com/PrestaShop/PrestaShop/pull/43042">#43042</a>)</td><td>Depuis la 9.2.0, selon la pull request</td><td>Produits dont la marque n'existe plus</td></tr><tr><td>Une catégorie indisponible sans parent actif renvoie une 404 au lieu d'une erreur 500 (<a href="https://github.com/PrestaShop/PrestaShop/pull/43348">#43348</a>)</td><td>Multiboutique surtout</td><td>Catégories en redirection 301 ou 302 sans cible</td></tr><tr><td>Un paramètre <code>?order=</code> invalide affiche le tri par défaut (<a href="https://github.com/PrestaShop/PrestaShop/pull/43471">#43471</a>, <a href="https://github.com/PrestaShop/PrestaShop/pull/43648">#43648</a>)</td><td>Toutes les boutiques</td><td>URL de tri dans les journaux du serveur</td></tr><tr><td>La redirection entre domaine avec et sans www ne double plus les paramètres (<a href="https://github.com/PrestaShop/PrestaShop/pull/43652">#43652</a>)</td><td>Boutiques dont PrestaShop gère lui-même cette redirection</td><td>En-tête <code>Location</code></td></tr><tr><td>Une URL simplifiée ne finit plus par un tiret après un crochet (<a href="https://github.com/PrestaShop/PrestaShop/pull/42501">#42501</a>)</td><td>Noms de produits avec <code>[…]</code></td><td>Nouvelles fiches</td></tr><tr><td>Les liens vers les pages CMS utilisent l'URL de la boutique visée (<a href="https://github.com/PrestaShop/PrestaShop/pull/41894">#41894</a>)</td><td>Multiboutique avec des URL de pages différentes</td><td>Liens <code>hreflang</code> et plan de site</td></tr></tbody></table></div>
+          <h2>2. Ce que cela change pour une boutique PrestaShop</h2>
+          <p><strong>Des erreurs 500 disparaissent de pages explorables.</strong> Google indique que ses robots réduisent leur rythme d'exploration en proportion du nombre d'URL en erreur 500, et que les URL qui renvoient cette erreur de façon persistante sont retirées de l'index (<a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes">Google, codes de statut HTTP</a>). Les trois cas corrigés n'ont pas le même poids. Une fiche produit en panne parce que sa marque a été supprimée est une vraie page perdue. Une URL comme <code>?order=product.name.ssss</code> n'a aucune valeur en soi, mais elle ajoute une erreur à la liste.</p>
+          <p><strong>La catégorie en 404 n'est pas forcément l'issue souhaitée.</strong> Le correctif évite la panne quand aucun parent actif n'est trouvé. Si vous attendiez une redirection, il faut désigner une catégorie cible dans la fiche de la catégorie : la mise à jour ne la choisira pas pour vous.</p>
+          <p><strong>Les URL déjà enregistrées ne changent pas toutes seules.</strong> Le correctif du tiret final modifie la fonction qui fabrique l'URL à partir du nom. Dans le code de la 9.2.2, l'import CSV de produits et le webservice conservent une URL existante lorsqu'elle est valide, et un tiret final est valide. Une fiche en <code>lampe-de-bureau-noir-</code> garde donc son adresse.</p>
+          <p><strong>Un réglage demande un geste.</strong> Le fichier <code>.htaccess</code> produit avec l'optimisation Apache compresse désormais aussi le JSON, le XML et le texte brut. PrestaShop annonce qu'un listing filtré passe d'environ 620 Ko à 20 Ko, et demande d'enregistrer une fois la page <strong>Paramètres avancés &gt; Performances</strong> après la mise à jour pour régénérer le fichier.</p>
+          <h2>3. Le test : quelles langues perdaient leurs données structurées ?</h2>
+          <p>Depuis la 9.2.0, PrestaShop ajoute les caractéristiques du produit au balisage <code>Product</code>. Pour réunir plusieurs valeurs sur une ligne, le code remplaçait les sauts de ligne octet par octet. Or l'octet <code>0x85</code>, traité comme un saut de ligne, fait aussi partie de certaines lettres en UTF-8. La lettre était coupée, puis l'encodage JSON échouait.</p>
+          <p>Le <a href="https://github.com/PrestaShop/PrestaShop/issues/43046">rapport de bug</a> décrit la suite : objet JavaScript <code>prestashop</code> vide, quantité et miniatures inutilisables, données structurées du produit perdues. Son auteur compte 83 produits touchés sur 571 dans sa boutique.</p>
+          <p>Nous avons rejoué l'ancienne et la nouvelle expression sous PHP 8.3.30, sur les alphabets de plusieurs langues européennes.</p>
+          <div class="article-table-wrapper"><table class="article-table"><thead><tr><th>Alphabet testé</th><th>Lettres qui cassaient le balisage</th></tr></thead><tbody><tr><td>Français, allemand, espagnol, italien, portugais, tchèque, roumain</td><td>aucune</td></tr><tr><td>Polonais</td><td>ą</td></tr><tr><td>Langues nordiques</td><td>Å (majuscule seulement)</td></tr><tr><td>Grec</td><td>υ</td></tr><tr><td>Cyrillique</td><td>х et Ѕ, entre autres</td></tr></tbody></table></div>
+          <p>Une boutique uniquement en français n'était donc pas exposée par ses accents : <code>forêt</code>, <code>été</code> et <code>œuvre</code> passent sans dommage. Le risque apparaît avec une deuxième langue, ou avec une valeur comme <code>Ångström</code> dans une fiche technique. Une boutique française traduite en polonais pouvait ainsi avoir un balisage intact en français et absent sur les mêmes produits en polonais.</p>
+          <p>L'enjeu dépasse la caractéristique elle-même. Dans le thème Hummingbird 2.1.2, le bloc <code>Product</code> est encodé d'un seul tenant : si une valeur échoue, le nom, l'image et l'offre partent avec elle. Ces trois propriétés sont obligatoires pour les fiches marchandes de Google (<a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing">documentation des fiches marchandes</a>).</p>
+          <h3>La redirection www, avant et après</h3>
+          <p>Second test, avec une boutique configurée sur <code>www.exemple.test</code> et une visite sans www :</p>
+          <div class="article-table-wrapper"><table class="article-table"><thead><tr><th>URL demandée</th><th>Redirection en 9.2.1</th><th>Redirection en 9.2.2</th></tr></thead><tbody><tr><td><code>/fr/3-vetements</code></td><td><code>/fr/3-vetements</code></td><td>identique</td></tr><tr><td><code>/fr/3-vetements?page=2</code></td><td><code>/fr/3-vetements?page=2?page=2</code></td><td><code>/fr/3-vetements?page=2</code></td></tr></tbody></table></div>
+          <p>Sans paramètre, rien ne changeait. Avec un seul paramètre, sa valeur était polluée : <code>page</code> devenait <code>2?page=2</code>. Un identifiant de campagne seul dans l'URL subit le même sort.</p>
+          <h3>Et si vous n'êtes pas en 9.2 ?</h3>
+          <p>Nous avons cherché l'ancien code dans deux autres versions. La redirection www et la lecture du paramètre <code>?order=</code> sont écrites de la même façon dans les versions 8.2.9 et 9.1.5. Le défaut des données structurées n'y figure pas, car cet ajout date de la 9.2.0. La fonction fautive de redirection des catégories est présente en 9.1.5, absente en 8.2.9.</p>
+          <div class="article-remark-block"><strong>Lecture de consultant.</strong> Je ne présenterais pas la 9.2.2 comme une mise à jour « SEO » : la sécurité suffit à la justifier, et la plupart des boutiques françaises à une seule langue verront peu de différence dans Google. Je m'occuperais d'abord des fiches traduites, parce que cette panne passe facilement inaperçue si vous ne contrôlez que la version française : la page s'affiche et renvoie un code 200, alors que le balisage manque et que la quantité ou les miniatures ne répondent plus. Pour les tirets en fin d'URL, je ne toucherais à rien : changer une adresse déjà indexée pour un caractère crée une redirection sans bénéfice démontré. Mon hypothèse, à vérifier sur vos données : si vous constatez une baisse des fiches marchandes depuis le passage en 9.2, limitée à une langue, ce défaut est une piste à examiner avant d'accuser une mise à jour de Google.</div>
+          <h2>Que vérifier cette semaine</h2>
+          <ol><li><strong>Mettre à jour, puis dater.</strong> Sauvegardez fichiers et base, passez en 9.2.2 et notez le jour et l'heure. La mise à jour de cœur de décembre s'est terminée le 18 décembre (<a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X">tableau de bord Google</a>) : sans cette note, vous ne pourrez pas séparer les deux événements.</li><li><strong>Repérer les valeurs à risque.</strong> Sur une copie de la base, cette requête en lecture liste les valeurs qui contiennent l'octet en cause (adaptez le préfixe <code>ps_</code>) :<pre><code>SELECT id_feature_value, id_lang, value
+FROM ps_feature_value_lang
+WHERE HEX(value) REGEXP '^(..)*85';</code></pre>Aucun résultat : vos fiches n'étaient pas touchées par ce défaut.</li><li><strong>Contrôler une fiche par langue.</strong> Dans le code source, cherchez <code>"@type":"Product"</code> et <code>var prestashop =</code>. Validez ensuite l'URL avec le test des résultats enrichis de Google.</li><li><strong>Tester la redirection www</strong> avec un paramètre, en remplaçant le domaine par la variante que vous n'utilisez pas : <code>curl -sI "https://exemple.fr/?test=1"</code>. L'en-tête <code>Location</code> ne doit contenir qu'un seul <code>?</code>.</li><li><strong>Lire les erreurs serveur.</strong> Dans la Search Console, ouvrez <strong>Indexation &gt; Pages</strong>, puis le motif « Erreur serveur (5xx) ». Cherchez les fiches produits, les catégories désactivées et les URL avec <code>order=</code>, puis demandez la validation après correction.</li><li><strong>Enregistrer la page Performances</strong> dans <strong>Paramètres avancés &gt; Performances</strong> si l'optimisation Apache est active.</li></ol>
+          <h2>Limites</h2>
+          <ul><li>Les tests rejouent les expressions modifiées par les correctifs, hors d'une boutique. Ils ne remplacent pas un contrôle sur votre thème, vos modules et vos surcharges.</li><li>La perte du bloc <code>Product</code> est établie pour Hummingbird 2.1.2 par lecture du gabarit. Un autre thème ou un module de données structurées peut produire son propre balisage.</li><li>La redirection www peut être traitée par l'hébergeur ou le serveur avant PrestaShop : dans ce cas, le défaut ne se voyait pas.</li><li>Rien ici ne mesure un effet sur le classement ou le trafic, et la liste n'épuise pas les correctifs de la version.</li></ul>
+          <p class="article-method-note"><strong>Comment cet article a été produit.</strong> Faits vérifiés dans les sources listées plus bas ; lecture des correctifs cités, comparaison du code des versions 8.2.9, 9.1.5, 9.2.1 et 9.2.2, et test des expressions modifiées sous PHP 8.3.30, réalisés le 22 décembre 2026 (fichiers conservés). Rédigé avec l'aide de Claude (Anthropic), puis relu et validé par Lefi Abdelmonem avant publication.</p>
+          <h2>Sources</h2>
+          <ul class="article-sources"><li>PrestaShop, « PrestaShop 9.2.2 is available », 17/12/2026. <a href="https://build.prestashop-project.org/news/2026/prestashop-9-2-2-maintenance-release/">build.prestashop-project.org</a> (consultée le 22/12/2026)</li><li>PrestaShop, comparaison du code 9.2.1 et 9.2.2. <a href="https://github.com/PrestaShop/PrestaShop/compare/9.2.1...9.2.2">github.com/PrestaShop</a> (consultée le 22/12/2026)</li><li>PrestaShop, avis de sécurité GHSA-cw6r-fp2q-93mx, 17/12/2026. <a href="https://github.com/PrestaShop/PrestaShop/security/advisories/GHSA-cw6r-fp2q-93mx">github.com/PrestaShop</a> (consulté le 22/12/2026)</li><li>PrestaShop, rapport de bug n° 43046 sur les données structurées. <a href="https://github.com/PrestaShop/PrestaShop/issues/43046">github.com/PrestaShop</a> (consulté le 22/12/2026)</li><li>PrestaShop, pull requests n° 43047, 43042, 43348, 43471, 43648, 43652, 42501, 41894 et <a href="https://github.com/PrestaShop/PrestaShop/pull/43362">43362</a>, liens dans le texte (consultées le 22/12/2026)</li><li>Google, « How HTTP status codes affect Google's crawlers », mise à jour du 04/02/2026. <a href="https://developers.google.com/crawling/docs/troubleshooting/http-status-codes">developers.google.com</a> (consultée le 22/12/2026)</li><li>Google Search Central, données structurées des fiches marchandes. <a href="https://developers.google.com/search/docs/appearance/structured-data/merchant-listing">developers.google.com</a> (consultée le 22/12/2026)</li><li>Google Search Status Dashboard, « December 2026 core update ». <a href="https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X">status.search.google.com</a> (consulté le 22/12/2026)</li></ul>
+          <p><strong>À lire aussi :</strong> <a href="../prestashop-9-2-1-security-release-seo/">PrestaShop 9.2.1 : 18 failles corrigées, à vérifier pour le SEO</a></p>
+
+        </div>
+
+        <div class="article-cta-box">
+          <h3>Besoin d'un diagnostic sur votre boutique ?</h3>
+          <p>
+            Consultant SEO e-commerce et ingénieur PrestaShop, j'analyse les redirections, les erreurs serveur et le balisage produit d'une boutique avant et après un changement de version.
+          </p>
+          <a href="../#contact" class="btn-primary" style="display: inline-flex; align-items: center; gap: 8px; padding: 12px 28px; border-radius: 9999px; text-decoration: none;">
+            Me contacter
+          </a>
+          <p style="margin-top: 16px; margin-bottom: 0; font-size: 0.92rem;">
+            <a href="../freelance-prestashop/" style="color: var(--accent-seo); font-weight: 600; text-decoration: none;">Audit &amp; assainissement par un développeur freelance PrestaShop certifié &rarr;</a>
+          </p>
+        </div>
+
+      </article>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer" style="margin-top: auto; border-top: 1px solid var(--border-color); padding: 32px 0;">
+      <div class="container footer-container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+        <div class="footer-copy">
+          <p>&copy; 2026 Lefi Abdelmonem. Tous droits réservés.</p>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px;">Activateur France Num (GENISOFT). Certification Opquast « Maîtrise de la qualité en projet web ».</p>
+        </div>
+        <div class="footer-links" style="display: flex; gap: 16px;">
+          <a href="../" class="footer-link">Accueil</a>
+          <a href="../#services" class="footer-link">Expertises</a>
+          <a href="../#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
